@@ -1,3 +1,7 @@
+
+
+何故 Next.kjsなのか。　Progressive Enhancement
+jsが動作してない環境でも影響を受けてない
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
